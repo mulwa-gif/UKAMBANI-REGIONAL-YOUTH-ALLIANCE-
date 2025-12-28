@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ukambani Regional Youth Alliance (URYA) — Youth United for Regional Transformation</title>
+  <meta name="description" content="URYA brings together youth from Machakos, Makueni & Kitui to drive empowerment, leadership, innovation and community development across Ukambani." />
+  <meta name="keywords" content="Urya, Ukambani, Youth, Machakos, Makueni, Kitui, leadership, empowerment, community development" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b6b3f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ukambani Regional Youth Alliance (URYA)" />
+  <meta property="og:description" content="Youth United for Regional Transformation — Empowering young leaders across Machakos, Makueni & Kitui." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'><rect width='100%' height='100%' fill='%230b6b3f'/><text x='50%' y='50%' font-size='40' text-anchor='middle' fill='%23fff'>URYA — Youth United for Regional Transformation</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#0b6b3f;       /* growth */
+      --blue:#0b5fa8;        /* innovation & trust */
+      --gold:#d7a500;        /* hope & leadership */
+      --earth:#8b5a2b;       /* earth tone */
+      --muted:#6b7280;
+      --bg:#f7faf9;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.7);
+      --max-width:1200px;
+      --radius:12px;
+      --accent-gradient: linear-gradient(135deg,var(--green),var(--blue));
+      --ease: cubic-bezier(.2,.9,.2,1);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, Poppins, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#0f1724;
+      background:linear-gradient(180deg, #f7faf9 0%, #eef6f3 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Container */
+    .wrap{max-width:var(--max-width); margin:0 auto; padding:0 20px;}
+
+    /* Sticky Header */
+    header{
+      position:sticky; top:0; z-index:1200;
+      backdrop-filter: blur(6px);
+      background:linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.7));
+      border-bottom: 1px solid rgba(11,107,63,0.06);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:20px; padding:10px 0;
+    }
+    .brand{display:flex; align-items:center; gap:14px;}
+    .logo{
+      display:flex; align-items:center; gap:10px; cursor:pointer;
+    }
+    /* 3D-ish logo (SVG + CSS transform) */
+    .logo-cube{
+      width:64px; height:64px; display:grid; place-items:center;
+      perspective:800px;
+    }
+    .cube{
+      width:54px; height:54px; transform-style:preserve-3d;
+      animation:spin 12s linear infinite;
+    }
+    @keyframes spin{
+      0%{transform:rotateX(0deg) rotateY(0deg) rotateZ(0deg)}
+      50%{transform:rotateX(8deg) rotateY(180deg) rotateZ(3deg)}
+      100%{transform:rotateX(0deg) rotateY(360deg) rotateZ(0deg)}
+    }
+    .face{
+      position:absolute; width:54px; height:54px; display:grid; place-items:center;
+      font-weight:700; color:#fff; border-radius:8px;
+      box-shadow:0 6px 20px rgba(11,107,63,0.12);
+      font-family:Poppins, Inter;
+    }
+    .face.front{background:var(--green); transform:translateZ(27px)}
+    .face.top{background:var(--blue); transform:rotateX(90deg) translateZ(27px)}
+    .face.right{background:var(--gold); transform:rotateY(90deg) translateZ(27px)}
+    .logotext{font-weight:700; font-size:16px; color:var(--green)}
+    .slogan{font-size:12px; color:var(--muted)}
+
+    /* Nav items */
+    nav ul{display:flex; gap:10px; list-style:none; margin:0; padding:0; align-items:center}
+    nav a{display:inline-block; padding:10px 12px; text-decoration:none; color:#0f1724; font-weight:600; border-radius:8px}
+    nav a:hover{background:rgba(11,111,63,0.06)}
+    .cta{
+      background:var(--accent-gradient);
+      color:#fff; padding:10px 14px; border-radius:10px; box-shadow:0 6px 24px rgba(11,107,63,0.16);
+    }
+    .secondary-cta{background:transparent; border:1px solid rgba(11,107,63,0.08); padding:8px 12px; color:var(--green)}
+
+    /* Hero */
+    .hero{
+      display:grid; grid-template-columns: 1fr; align-items:center; gap:24px;
+      padding:48px 0;
+    }
+    .hero-inner{display:grid; gap:18px; align-items:center}
+    .hero-grid{display:grid; grid-template-columns:1fr; gap:20px; align-items:center;}
+    .hero-copy h1{font-size:clamp(28px,4.5vw,44px); margin:0; line-height:1.02}
+    .hero-copy p{margin:0; color:var(--muted); font-size:16px}
+    .hero-ctas{display:flex; gap:12px; flex-wrap:wrap}
+    .hero-media{
+      border-radius:16px; overflow:hidden; box-shadow:0 20px 60px rgba(11,107,63,0.12);
+      background:linear-gradient(180deg, rgba(11,95,168,0.06), rgba(11,107,63,0.03));
+      min-height:260px; display:grid; place-items:center;
+    }
+    .hero-media img, .hero-media video{width:100%; height:100%; object-fit:cover; display:block}
+
+    /* Cards: programs, stats, testimonials */
+    .cards{display:grid; gap:16px}
+    .programs{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px}
+    .card{
+      background:var(--card); padding:18px; border-radius:12px; box-shadow:0 8px 30px rgba(11,107,63,0.06);
+      transition:transform .28s var(--ease), box-shadow .28s var(--ease);
+    }
+    .card:hover{transform:translateY(-6px); box-shadow:0 18px 40px rgba(11,107,63,0.12)}
+    .card img{width:100%; height:140px; object-fit:cover; border-radius:8px; display:block}
+    .card h3{margin:12px 0 6px}
+    .card p{margin:0; color:var(--muted); font-size:14px}
+
+    /* Counters */
+    .stats{display:flex; gap:16px; flex-wrap:wrap; align-items:center}
+    .stat{flex:1; min-width:140px; text-align:center; padding:16px; border-radius:12px; background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));}
+    .stat h4{margin:0; font-size:28px; color:var(--green)}
+    .stat p{margin:6px 0 0; color:var(--muted); font-weight:600}
+
+    /* Carousel simple */
+    .carousel{position:relative; overflow:hidden; border-radius:12px}
+    .carousel-track{display:flex; gap:12px; transition:transform .6s var(--ease)}
+    .carousel-item{min-width:260px; flex:0 0 auto;}
+    .carousel-controls{display:flex; gap:8px}
+    .btn{cursor:pointer; border:none; padding:10px 12px; border-radius:10px; background:#fff; box-shadow:0 6px 20px rgba(11,107,63,0.06)}
+    .btn:focus{outline:3px solid rgba(11,107,63,0.12)}
+
+    /* Sections */
+    section{padding:40px 0; border-bottom:1px dashed rgba(11,107,63,0.03)}
+    section h2{margin:0 0 18px; font-size:22px}
+    .muted{color:var(--muted)}
+
+    /* Two-column layouts */
+    .cols{display:grid; grid-template-columns:1fr 360px; gap:20px}
+    @media (max-width:920px){ .cols{grid-template-columns:1fr} .hero{padding:28px 0} .logo-cube{display:none} .brand .logotext{display:block} }
+
+    /* Forms */
+    form{display:grid; gap:10px}
+    label{font-size:13px; color:var(--muted)}
+    input[type=text], input[type=email], input[type=tel], textarea, select{
+      padding:12px; border-radius:10px; border:1px solid rgba(11,107,63,0.08);
+      font-size:15px; width:100%; background:transparent;
+    }
+    textarea{min-height:120px; resize:vertical}
+    .form-actions{display:flex; gap:10px; align-items:center}
+
+    /* Gallery */
+    .gallery-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px}
+    .gallery-grid img{width:100%; height:140px; object-fit:cover; border-radius:8px; cursor:pointer}
+    .filters{display:flex; gap:6px; flex-wrap:wrap}
+
+    /* Footer */
+    footer{padding:32px 0; background:linear-gradient(180deg, rgba(11,107,63,0.02), transparent)}
+    .footer-grid{display:grid; grid-template-columns:1fr 200px; gap:20px; align-items:start}
+    .socials{display:flex; gap:8px}
+
+    /* Tiny helpers */
+    .tag{display:inline-block; padding:6px 10px; background:rgba(11,107,63,0.06); color:var(--green); border-radius:999px; font-weight:600; font-size:13px}
+    .center{text-align:center}
+    .hidden{display:none}
+    .pill{padding:6px 10px; border-radius:999px; background:var(--card); box-shadow:0 6px 16px rgba(11,107,63,0.06);}
+
+    /* Responsive tweaks */
+    @media (max-width:640px){
+      .hero-media{min-height:200px}
+      nav ul{display:none}
+      .mobile-nav-button{display:inline-block}
+    }
+
+    /* Lightbox */
+    .lightbox{
+      position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(0,0,0,0.7); z-index:1400;
+    }
+    .lightbox img, .lightbox video{max-width:92%; max-height:84%; border-radius:8px; box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+    .lb-close{position:absolute; top:18px; right:18px; background:#fff; border-radius:999px; padding:8px; border:none}
+
+    /* Admin edit btn */
+    .admin-tools{position:fixed; right:18px; bottom:18px; z-index:1500}
+  </style>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header role="banner" aria-label="Main header">
+    <div class="wrap nav" role="navigation" aria-label="Primary">
+      <div class="brand" onclick="goHome()" style="cursor:pointer">
+        <div class="logo">
+          <div class="logo-cube" aria-hidden="true">
+            <div class="cube" style="position:relative">
+              <div class="face front">U</div>
+              <div class="face top">R</div>
+              <div class="face right">YA</div>
+            </div>
+          </div>
+          <div>
+            <div class="logotext">URYA</div>
+            <div class="slogan">Youth United for Regional Transformation</div>
+          </div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home" data-scroll>Home</a></li>
+          <li><a href="#about" data-scroll>About</a></li>
+          <li><a href="#programs" data-scroll>Programs</a></li>
+          <li><a href="#events" data-scroll>Events</a></li>
+          <li><a href="#news" data-scroll>News</a></li>
+          <li><a href="#gallery" data-scroll>Gallery</a></li>
+          <li><a href="#join" data-scroll>Get Involved</a></li>
+          <li><a href="#contact" data-scroll>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex; gap:10px; align-items:center">
+        <select id="lang" aria-label="Language switcher" style="padding:8px;border-radius:8px">
+          <option value="en">EN</option>
+          <option value="sw">SW</option>
+          <option value="ki">KI</option>
+        </select>
+        <button class="cta" onclick="openSection('#join')">Join Us</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO / HOMEPAGE -->
+    <section id="home" aria-label="Home hero">
+      <div class="wrap hero">
+        <div class="hero-inner">
+          <div class="hero-grid cols">
+            <div>
+              <div class="hero-copy">
+                <div class="tag">Ukambani • Youth • Transformation</div>
+                <h1 id="hero-title">Youth United for Regional Transformation</h1>
+                <p id="hero-sub">UKAMBANI REGIONAL YOUTH ALLIANCE (URYA) — Mobilising and equipping youth in Machakos, Makueni & Kitui with leadership, innovation, and community-driven solutions.</p>
+
+                <div class="hero-ctas" role="group" aria-label="Primary actions">
+                  <button class="cta" onclick="openSection('#join')">Join Us</button>
+                  <button class="secondary-cta" onclick="openDonate()">Donate</button>
+                  <button class="pill" onclick="scrollToSection('#about')">Learn More</button>
+                </div>
+
+                <div style="margin-top:16px; display:flex; gap:8px; align-items:center;">
+                  <div style="display:flex; gap:6px; align-items:center;">
+                    <div class="stat" style="min-width:120px; padding:8px;">
+                      <h4 data-counter="12000">0</h4>
+                      <p>Youth reached</p>
+                    </div>
+                    <div class="stat" style="min-width:120px; padding:8px;">
+                      <h4 data-counter="3">0</h4>
+                      <p>Counties</p>
+                    </div>
+                    <div class="stat" style="min-width:120px; padding:8px;">
+                      <h4 data-counter="85">0</h4>
+                      <p>Projects</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-media" role="region" aria-label="Hero media">
+              <!-- Choose hero variant: image / video / animated -->
+              <picture id="hero-media-variant">
+                <source media="(min-width:800px)" srcset="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop">
+                <img alt="Young people in Ukambani engaged in community work" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop">
+              </picture>
+            </aside>
+          </div>
+
+          <!-- Featured Programs -->
+          <div>
+            <h2>Featured Programs & Initiatives</h2>
+            <div class="programs" id="featured-programs" aria-live="polite">
+              <article class="card">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=800&auto=format&fit=crop" alt="Leadership program">
+                <h3>Leadership & Mentorship</h3>
+                <p>Structured mentorship pairing youth with regional leaders to build leadership skills and civic engagement.</p>
+                <div style="margin-top:10px"><button class="pill" onclick="openSection('#programs')">Learn More</button></div>
+              </article>
+              <article class="card">
+                <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=800&auto=format&fit=crop" alt="Entrepreneurship">
+                <h3>Skills & Entrepreneurship</h3>
+                <p>Training and seed grants to support youth-led startups and income-generating projects across Ukambani.</p>
+                <div style="margin-top:10px"><button class="pill" onclick="openSection('#programs')">Learn More</button></div>
+              </article>
+              <article class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="Community service">
+                <h3>Community Service</h3>
+                <p>Community-driven projects in health, education, and infrastructure that place youth at the center of transformation.</p>
+                <div style="margin-top:10px"><button class="pill" onclick="openSection('#programs')">Volunteer</button></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Events carousel -->
+          <div>
+            <h2>Upcoming Events</h2>
+            <div class="carousel" id="events-carousel" aria-label="Upcoming events">
+              <div class="carousel-track" id="events-track">
+                <!-- event items added by JS -->
+              </div>
+            </div>
+            <div style="margin-top:10px;" class="carousel-controls">
+              <button class="btn" onclick="prevCarousel()">◀</button>
+              <button class="btn" onclick="nextCarousel()">▶</button>
+            </div>
+          </div>
+
+          <!-- Testimonials -->
+          <div>
+            <h2>Voices of URYA</h2>
+            <div class="carousel" id="testimonials" aria-live="polite">
+              <div class="carousel-track" id="test-track">
+                <div class="carousel-item card">
+                  <p>"URYA gave me the confidence and platform to start a community enterprise in Kitui — today we employ 15 youth."</p>
+                  <strong>- Faith, Makueni</strong>
+                </div>
+                <div class="carousel-item card">
+                  <p>"Through mentorship I learnt leadership skills that helped me win a leadership position in my community."</p>
+                  <strong>- John, Machakos</strong>
+                </div>
+                <div class="carousel-item card">
+                  <p>"The climate project taught us sustainable farming techniques that increased yield during dry seasons."</p>
+                  <strong>- Esther, Kitui</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social + Newsletter -->
+          <div class="cols">
+            <div>
+              <h2>Stay Connected</h2>
+              <p class="muted">Follow us on social and subscribe to our newsletter for updates, events and stories from Ukambani youth.</p>
+              <div style="display:flex; gap:8px; margin-top:10px">
+                <a href="#" title="Facebook" aria-label="Facebook" class="pill">Facebook</a>
+                <a href="#" title="Instagram" aria-label="Instagram" class="pill">Instagram</a>
+                <a href="#" title="Twitter" aria-label="Twitter" class="pill">X</a>
+              </div>
+            </div>
+
+            <aside>
+              <h3>Newsletter</h3>
+              <form id="newsletter-form" onsubmit="subscribeNewsletter(event)" aria-label="Newsletter signup">
+                <label for="news-email">Email</label>
+                <input id="news-email" type="email" placeholder="you@email.com" required />
+                <div class="form-actions">
+                  <button class="cta" type="submit">Subscribe</button>
+                  <button type="button" class="secondary-cta" onclick="openSection('#news')">Read News</button>
+                </div>
+              </form>
+            </aside>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="wrap cols">
+        <div>
+          <h2 id="about-heading">About URYA</h2>
+          <p id="vision"><strong>Vision:</strong> Empowered and united youth transforming Ukambani.</p>
+          <p id="mission"><strong>Mission:</strong> To equip young people with skills, opportunities, and platforms for leadership and community impact across Machakos, Makueni and Kitui.</p>
+
+          <h3>History</h3>
+          <p class="muted">URYA was formed as a coalition of youth groups across the three Ukambani counties to unify efforts in leadership, entrepreneurship and civic engagement. Our collaborative model prioritises local leadership, evidence-based programs and youth-led solutions.</p>
+
+          <h3>Core Values</h3>
+          <ul>
+            <li>Unity</li><li>Leadership</li><li>Innovation</li><li>Youth Empowerment</li><li>Inclusion</li><li>Collaboration</li>
+          </ul>
+
+          <h3>Leadership Team</h3>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Leader photo">
+              <h4>Jane W.</h4>
+              <p class="muted">Executive Director — championing youth-led initiatives across Ukambani. <a href="#" title="LinkedIn">LinkedIn</a></p>
+            </div>
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1545996124-1f0d2f1e7f10?q=80&w=800&auto=format&fit=crop" alt="Leader photo">
+              <h4>David K.</h4>
+              <p class="muted">Programs Manager — focus on entrepreneurship and technical skills.</p>
+            </div>
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=800&auto=format&fit=crop" alt="Leader photo">
+              <h4>Esther M.</h4>
+              <p class="muted">Partnerships & Communications — donor relations and public engagement.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <aside>
+          <h3>Timeline</h3>
+          <div class="card">
+            <p><strong>2019</strong> — URYA founded</p>
+            <p><strong>2020</strong> — First leadership cohort (Machakos)</p>
+            <p><strong>2022</strong> — Regional expansion to Makueni & Kitui</p>
+            <p><strong>2024</strong> — 10,000+ youth reached</p>
+          </div>
+
+          <h3>Quick Facts</h3>
+          <div class="card">
+            <p><strong>Counties:</strong> Machakos, Makueni, Kitui</p>
+            <p><strong>Focus:</strong> Leadership, Entrepreneurship, Community Service, Climate Action</p>
+            <p><strong>Contact:</strong> info@urya.org | +254 700 000 000</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs" aria-labelledby="programs-heading">
+      <div class="wrap">
+        <h2 id="programs-heading">Programs & Initiatives</h2>
+        <p class="muted">Filter programs by county or focus area.</p>
+
+        <div class="filters" role="toolbar" aria-label="Program filters" style="margin:12px 0">
+          <button class="pill" data-filter="all" onclick="filterPrograms('all')">All</button>
+          <button class="pill" data-filter="leadership" onclick="filterPrograms('leadership')">Leadership</button>
+          <button class="pill" data-filter="skills" onclick="filterPrograms('skills')">Skills</button>
+          <button class="pill" data-filter="community" onclick="filterPrograms('community')">Community</button>
+          <button class="pill" data-filter="climate" onclick="filterPrograms('climate')">Climate</button>
+        </div>
+
+        <div id="program-list" class="programs" aria-live="polite">
+          <!-- Program cards (JS can append more) -->
+          <article class="card" data-type="leadership" data-counties="Machakos,Makueni">
+            <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Regional Leadership Bootcamp</h3>
+            <p>Intensive training for emerging youth leaders with placements in county projects.</p>
+            <p><strong>Target:</strong> Machakos, Makueni</p>
+            <div style="margin-top:10px"><button class="pill" onclick="openProgram('Regional Leadership Bootcamp')">Join Program</button></div>
+          </article>
+
+          <article class="card" data-type="skills" data-counties="Kitui">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Entrepreneurship Incubator</h3>
+            <p>Start-up support, mentorship and seed funding for youth-led businesses.</p>
+            <p><strong>Target:</strong> Kitui</p>
+            <div style="margin-top:10px"><button class="pill" onclick="openProgram('Entrepreneurship Incubator')">Join Program</button></div>
+          </article>
+
+          <article class="card" data-type="community" data-counties="Machakos,Kitui">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Community Health Outreach</h3>
+            <p>Health camps and awareness campaigns led by trained youth volunteers.</p>
+            <p><strong>Target:</strong> Machakos, Kitui</p>
+            <div style="margin-top:10px"><button class="pill" onclick="openProgram('Community Health Outreach')">Volunteer</button></div>
+          </article>
+
+          <article class="card" data-type="climate" data-counties="Makueni,Kitui">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Climate Resilience & Sustainable Farming</h3>
+            <p>Training on climate-smart agriculture and water harvesting techniques for youth farmers.</p>
+            <p><strong>Target:</strong> Makueni, Kitui</p>
+            <div style="margin-top:10px"><button class="pill" onclick="openProgram('Climate Resilience')">Join Program</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" aria-labelledby="events-heading">
+      <div class="wrap">
+        <h2 id="events-heading">Events</h2>
+        <p class="muted">Interactive calendar and event registration.</p>
+
+        <div style="display:flex; gap:20px; align-items:flex-start; flex-wrap:wrap">
+          <div style="flex:1; min-width:300px">
+            <div id="calendar" class="card" aria-label="Events calendar">
+              <!-- Calendar rendered by JS -->
+            </div>
+          </div>
+
+          <div style="width:360px">
+            <div class="card">
+              <h3>Upcoming</h3>
+              <div id="upcoming-list"></div>
+              <div style="margin-top:10px"><button class="pill" onclick="openSection('#join')">Register for events</button></div>
+            </div>
+
+            <div class="card" style="margin-top:12px">
+              <h3>Past Events Gallery</h3>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop" alt="" style="width:100%;height:80px;object-fit:cover;border-radius:6px" />
+                <img src="https://images.unsplash.com/photo-1531219432768-6c7c7f8f6f3a?q=80&w=800&auto=format&fit=crop" alt="" style="width:100%;height:80px;object-fit:cover;border-radius:6px" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWS / BLOG -->
+    <section id="news" aria-labelledby="news-heading">
+      <div class="wrap">
+        <h2 id="news-heading">News & Stories</h2>
+        <p class="muted">Latest updates, success stories and press releases.</p>
+
+        <div style="display:grid; grid-template-columns:2fr 1fr; gap:20px; margin-top:12px;">
+          <div>
+            <div id="posts" style="display:grid; gap:12px">
+              <!-- Posts appended by JS -->
+            </div>
+          </div>
+          <aside>
+            <div class="card">
+              <h4>Categories</h4>
+              <ul style="margin:0; padding:0; list-style:none">
+                <li><button class="pill" onclick="filterPosts('all')">All</button></li>
+                <li><button class="pill" onclick="filterPosts('success')">Success Stories</button></li>
+                <li><button class="pill" onclick="filterPosts('press')">Press</button></li>
+                <li><button class="pill" onclick="filterPosts('ann')">Announcements</button></li>
+              </ul>
+            </div>
+
+            <div class="card" style="margin-top:12px">
+              <h4>Newsletter</h4>
+              <form onsubmit="subscribeNewsletter(event)">
+                <label for="news-email-2">Email</label>
+                <input id="news-email-2" type="email" required />
+                <div style="margin-top:6px"><button class="cta">Subscribe</button></div>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY / MEDIA -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <h2 id="gallery-heading">Gallery & Media</h2>
+        <p class="muted">Explore images and videos from our programs. Choose a layout:</p>
+
+        <div style="display:flex; gap:8px; margin:10px 0">
+          <select id="gallery-layout" onchange="renderGallery()" class="pill">
+            <option value="grid">Grid</option>
+            <option value="masonry">Masonry</option>
+            <option value="carousel">Carousel</option>
+          </select>
+
+          <div class="filters" style="margin-left:auto">
+            <button class="pill" onclick="filterGallery('all')">All</button>
+            <button class="pill" onclick="filterGallery('Machakos')">Machakos</button>
+            <button class="pill" onclick="filterGallery('Makueni')">Makueni</button>
+            <button class="pill" onclick="filterGallery('Kitui')">Kitui</button>
+          </div>
+        </div>
+
+        <div id="gallery-container" class="card gallery-grid" aria-live="polite">
+          <!-- images by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN / GET INVOLVED -->
+    <section id="join" aria-labelledby="join-heading">
+      <div class="wrap cols">
+        <div>
+          <h2 id="join-heading">Get Involved — Become a Member</h2>
+          <p class="muted">Join URYA and access training, mentorship, and community projects across Ukambani.</p>
+
+          <form id="membership-form" class="card" onsubmit="submitMembership(event)" aria-label="Membership registration">
+            <label for="m-name">Full name</label>
+            <input id="m-name" name="name" type="text" required>
+
+            <label for="m-age">Age</label>
+            <input id="m-age" name="age" type="text" required>
+
+            <label for="m-county">County</label>
+            <select id="m-county" name="county" required>
+              <option>Machakos</option><option>Makueni</option><option>Kitui</option><option>Other</option>
+            </select>
+
+            <label for="m-email">Email</label>
+            <input id="m-email" name="email" type="email" required>
+
+            <label for="m-phone">Phone (MPESA enabled)</label>
+            <input id="m-phone" name="phone" type="tel" required>
+
+            <label for="m-interest">I want to</label>
+            <select id="m-interest" name="interest">
+              <option>Join leadership programs</option>
+              <option>Volunteer</option>
+              <option>Start a project</option>
+              <option>Donate / Support</option>
+            </select>
+
+            <div class="form-actions" style="margin-top:10px">
+              <button class="cta" type="submit">Become a Member</button>
+              <button type="button" class="secondary-cta" onclick="openDonate()">Donate</button>
+            </div>
+          </form>
+
+          <div style="margin-top:12px">
+            <h3>Volunteer</h3>
+            <p class="muted">We frequently seek volunteers for outreach, training facilitation and event support. Submit your interest above.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Donate</h3>
+            <p class="muted">Support URYA activities through secure donations. Choose MPESA, PayPal or Card.</p>
+
+            <div style="display:grid; gap:8px; margin-top:8px">
+              <button class="pill" onclick="openDonate('mpesa')">Donate with MPESA</button>
+              <button class="pill" onclick="openDonate('paypal')">Donate with PayPal</button>
+              <button class="pill" onclick="openDonate('card')">Card / Bank Transfer</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h3>Recurring Support</h3>
+            <p class="muted">Set up monthly contributions to sustain long term programs and mentorships.</p>
+            <button class="pill" onclick="openDonate()">Start Monthly</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap cols">
+        <div>
+          <h2 id="contact-heading">Contact Us</h2>
+          <p class="muted">Questions? Partnership proposals? Get in touch.</p>
+
+          <form class="card" onsubmit="submitContact(event)" aria-label="Contact form">
+            <label for="c-name">Name</label>
+            <input id="c-name" type="text" required>
+
+            <label for="c-email">Email</label>
+            <input id="c-email" type="email" required>
+
+            <label for="c-subject">Subject</label>
+            <input id="c-subject" type="text" required>
+
+            <label for="c-message">Message</label>
+            <textarea id="c-message" required></textarea>
+
+            <div class="form-actions">
+              <button class="cta" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Visit Us</h3>
+            <p>URYA Regional Office<br/>Nairobi Road, Machakos (example)</p>
+            <p><strong>Phone:</strong> +254 700 000 000</p>
+            <p><strong>Email:</strong> info@urya.org</p>
+            <div id="map" style="height:200px; background:linear-gradient(180deg,#e6f7ea,#f1fbff); border-radius:8px; display:grid; place-items:center; color:var(--muted)">Map placeholder</div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h3>Working Hours</h3>
+            <p class="muted">Mon - Fri: 8:00am — 5:00pm</p>
+            <p class="muted">Weekends: By appointment</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Ukambani Regional Youth Alliance</h3>
+        <p class="muted">© 2025 Ukambani Regional Youth Alliance. Youth United for Regional Transformation</p>
+        <div style="margin-top:8px" class="socials">
+          <a href="#" title="Facebook">Facebook</a>
+          <a href="#" title="Instagram">Instagram</a>
+          <a href="#" title="Twitter">X</a>
+          <a href="#" title="YouTube">YouTube</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li><a href="#about" data-scroll>About</a></li>
+          <li><a href="#programs" data-scroll>Programs</a></li>
+          <li><a href="#gallery" data-scroll>Gallery</a></li>
+          <li><a href="#contact" data-scroll>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <img id="lb-img" alt="">
+  </div>
+
+  <!-- Donation Modal (simple) -->
+  <div id="donation-modal" class="lightbox" aria-hidden="true">
+    <div style="background:var(--card); padding:18px; border-radius:12px; width:420px; max-width:92%; position:relative;">
+      <button class="lb-close" onclick="closeDonate()">✕</button>
+      <h3>Support URYA</h3>
+      <p class="muted">Choose your donation method. For production use integrate MPESA API / PayPal / Stripe securely.</p>
+      <div id="donate-forms">
+        <div>
+          <label>Method</label>
+          <select id="donate-method" onchange="renderDonateForm()">
+            <option value="mpesa">MPESA</option>
+            <option value="paypal">PayPal</option>
+            <option value="card">Card</option>
+          </select>
+
+          <div id="donate-mpesa" style="margin-top:10px">
+            <label>Phone (07..)</label>
+            <input id="donate-phone" type="tel" placeholder="07..." />
+            <label>Amount (KES)</label>
+            <input id="donate-amount" type="text" placeholder="1000" />
+            <div style="margin-top:8px"><button class="cta" onclick="processMpesa()">Donate with MPESA (STK demo)</button></div>
+            <p class="muted" style="font-size:13px;margin-top:8px">Note: This demo does not perform a real MPESA push. For live payments, integrate M-Pesa Daraja API and secure server-side tokens.</p>
+          </div>
+
+          <div id="donate-paypal" style="margin-top:10px; display:none">
+            <p class="muted">Pay with PayPal — this will redirect to PayPal checkout in a live system.</p>
+            <a class="cta" href="https://www.paypal.com/donate/?hosted_button_id=EXAMPLE" target="_blank" rel="noopener">Donate via PayPal</a>
+          </div>
+
+          <div id="donate-card" style="margin-top:10px; display:none">
+            <p class="muted">Card payments: integrate Stripe / PayPal or local bank gateway. Sample fields below:</p>
+            <label>Cardholder name</label><input type="text" id="card-name" />
+            <label>Card number</label><input type="text" id="card-number" />
+            <label>Expiry / CVC</label><input type="text" id="card-exp" />
+            <div style="margin-top:8px"><button class="cta" onclick="alert('Card checkout demo — integrate a secure gateway')">Pay</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin tools -->
+  <div class="admin-tools">
+    <button class="pill" onclick="toggleEditMode()" title="Edit content (local only)">Edit Content</button>
+    <button class="pill" onclick="exportContent()">Export</button>
+  </div>
+
+  <script>
+    /* ==========================
+       Simple SPA behaviors & data
+       ========================== */
+
+    // Smooth scrolling
+    document.querySelectorAll('[data-scroll]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = a.getAttribute('href');
+        scrollToSection(target);
+      })
+    });
+    function scrollToSection(selector){
+      const el = document.querySelector(selector);
+      if(!el) return;
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+    function openSection(sel){
+      scrollToSection(sel);
+    }
+    function goHome(){ scrollToSection('#home'); }
+
+    // Counters animation
+    function animateCounters(){
+      document.querySelectorAll('[data-counter]').forEach(el=>{
+        const end = +el.getAttribute('data-counter');
+        const duration = 1600; const start=0;
+        let startTime=null;
+        function step(ts){
+          if(!startTime) startTime=ts;
+          const progress = Math.min((ts-startTime)/duration,1);
+          el.textContent = Math.floor(progress * (end-start) + start).toLocaleString();
+          if(progress<1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      })
+    }
+
+    // Basic carousel for events and testimonials
+    let carouselIndex = 0;
+    function renderEvents(){
+      const events = [
+        {title:'Regional Youth Forum', date:'2026-01-24', venue:'Machakos Stadium', county:'Machakos', desc:'A summit for youth leaders across Ukambani.'},
+        {title:'Climate Farming Workshop', date:'2026-02-12', venue:'Makueni Agricultural Centre', county:'Makueni', desc:'Practical training on water harvesting.'},
+        {title:'Entrepreneur Pitch Night', date:'2026-03-05', venue:'Kitui Innovation Hub', county:'Kitui', desc:'Pitch for seed funding and mentorship.'}
+      ];
+      const track = document.getElementById('events-track');
+      track.innerHTML = '';
+      events.forEach(ev=>{
+        const div = document.createElement('div'); div.className='carousel-item card';
+        div.innerHTML = `<h4>${ev.title}</h4><p class="muted">${ev.date} • ${ev.venue} • ${ev.county}</p><p>${ev.desc}</p><div style="margin-top:8px"><button class="pill" onclick="openEventRegistration('${ev.title}')">Register</button></div>`;
+        track.appendChild(div);
+      });
+      // render upcoming list
+      const up = document.getElementById('upcoming-list'); up.innerHTML='';
+      events.slice(0,3).forEach(ev=>{
+        const e = document.createElement('div'); e.style.marginBottom='8px';
+        e.innerHTML = `<strong>${ev.title}</strong><div class="muted">${ev.date} • ${ev.venue}</div>`;
+        up.appendChild(e);
+      });
+    }
+    function prevCarousel(){
+      const track = document.getElementById('events-track');
+      const item = track.querySelector('.carousel-item');
+      if(!item) return;
+      const width = item.offsetWidth + 12;
+      carouselIndex = Math.max(0, carouselIndex - 1);
+      track.style.transform = `translateX(-${carouselIndex * width}px)`;
+    }
+    function nextCarousel(){
+      const track = document.getElementById('events-track');
+      const items = track.querySelectorAll('.carousel-item');
+      if(!items.length) return;
+      const width = items[0].offsetWidth + 12;
+      carouselIndex = Math.min(items.length - 1, carouselIndex + 1);
+      track.style.transform = `translateX(-${carouselIndex * width}px)`;
+    }
+
+    // Testimonials auto-scroll
+    setInterval(()=>{
+      const tTrack = document.getElementById('test-track');
+      if(!tTrack) return;
+      const items = tTrack.querySelectorAll('.carousel-item');
+      if(items.length<=1) return;
+      const cur = (Math.floor((Date.now()/4000)%items.length));
+      const w = items[0].offsetWidth + 12;
+      tTrack.style.transform = `translateX(-${cur*w}px)`;
+    }, 3000);
+
+    // Programs filter
+    function filterPrograms(type){
+      document.querySelectorAll('#program-list .card').forEach(card=>{
+        if(type==='all' || card.dataset.type===type) card.style.display='block'; else card.style.display='none';
+      });
+    }
+    function openProgram(name){
+      alert('Program: '+name+'\nPlease register via the membership form or contact the office.');
+      scrollToSection('#join');
+    }
+
+    // Events registration
+    function openEventRegistration(title){
+      const name = prompt('Register for: '+title+'\nPlease enter your full name:');
+      if(!name) return alert('Registration cancelled.');
+      alert('Thanks '+name+'! We have received your registration for '+title+'. Our team will contact you.');
+    }
+
+    // News / posts
+    const postsData = [
+      {id:1,title:'URYA launches regional incubator',date:'2025-11-01',category:'success',excerpt:'New incubator supporting 50 youth across Ukambani.',img:'https://images.unsplash.com/photo-1556761175-129418cb2dfe?q=80&w=1200&auto=format&fit=crop'},
+      {id:2,title:'Partnership with county governments',date:'2025-08-12',category:'press',excerpt:'Strategic MOUs signed to scale programs.',img:'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop'},
+      {id:3,title:'Success story: From soil to startup',date:'2025-05-22',category:'success',excerpt:'How a youth farmer built a climate-resilient business.',img:'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop'}
+    ];
+    function renderPosts(){
+      const posts = document.getElementById('posts');
+      posts.innerHTML='';
+      postsData.forEach(p=>{
+        const div = document.createElement('article'); div.className='card';
+        div.innerHTML = `<img src="${p.img}" alt="${p.title}"/><h3>${p.title}</h3><p class="muted">${p.date} • ${p.category}</p><p>${p.excerpt}</p><div style="margin-top:8px"><button class="pill" onclick="openPost(${p.id})">Read</button><button class="pill" onclick="sharePost(${p.id})">Share</button></div>`;
+        posts.appendChild(div);
+      });
+    }
+    function openPost(id){
+      const p = postsData.find(x=>x.id===id);
+      if(!p) return;
+      alert(p.title + "\n\n" + p.excerpt + "\n\nFull article demo. Implement CMS for full posts.");
+      scrollToSection('#news');
+    }
+    function sharePost(id){
+      const p = postsData.find(x=>x.id===id);
+      if(!p) return;
+      const url = location.href.split('#')[0] + '#news';
+      if(navigator.share){
+        navigator.share({title:p.title, text:p.excerpt, url});
+      } else {
+        window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank');
+      }
+    }
+    function filterPosts(cat){
+      renderPosts();
+      if(cat==='all') return;
+      document.querySelectorAll('#posts .card').forEach(card=>{
+        if(!card.innerHTML.includes(cat)) card.style.display='none';
+      });
+    }
+
+    // Gallery
+    const galleryItems = [
+      {id:1,src:'https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop',county:'Machakos',tag:'community'},
+      {id:2,src:'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1200&auto=format&fit=crop',county:'Makueni',tag:'leadership'},
+      {id:3,src:'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop',county:'Kitui',tag:'skills'},
+      {id:4,src:'https://images.unsplash.com/photo-1531219432768-6c7c7f8f6f3a?q=80&w=1200&auto=format&fit=crop',county:'Machakos',tag:'climate'},
+      {id:5,src:'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop',county:'Makueni',tag:'community'},
+    ];
+    function renderGallery(filter='all'){
+      const container = document.getElementById('gallery-container');
+      const layout = document.getElementById('gallery-layout').value;
+      container.innerHTML='';
+      let items = galleryItems.slice();
+      if(filter && filter!=='all') items = items.filter(it=>it.county===filter);
+      if(layout==='carousel'){
+        const track = document.createElement('div'); track.style.display='flex'; track.style.gap='8px'; track.style.overflowX='auto';
+        items.forEach(it=>{
+          const img = document.createElement('img'); img.src=it.src; img.alt='Gallery image'; img.style.width='240px'; img.style.height='160px'; img.style.objectFit='cover';
+          img.onclick = ()=>openLightbox(it.src);
+          track.appendChild(img);
+        });
+        container.appendChild(track);
+      } else {
+        items.forEach(it=>{
+          const img = document.createElement('img'); img.src=it.src; img.alt='Gallery image';
+          img.onclick = ()=>openLightbox(it.src);
+          container.appendChild(img);
+        });
+        if(layout==='masonry'){ container.style.gridAutoRows='8px'; container.querySelectorAll('img').forEach((img,i)=>img.style.height = (120 + (i%3)*40)+'px'); }
+        else { container.style.gridAutoRows='unset'; container.querySelectorAll('img').forEach(img=>img.style.height='140px'); }
+      }
+    }
+    function filterGallery(filter){ renderGallery(filter); }
+
+    // Lightbox
+    function openLightbox(src){
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lb-img');
+      img.src = src;
+      lb.style.display='flex'; lb.setAttribute('aria-hidden','false');
+    }
+    function closeLightbox(){
+      const lb = document.getElementById('lightbox');
+      lb.style.display='none'; lb.setAttribute('aria-hidden','true');
+      document.getElementById('lb-img').src='';
+    }
+
+    // Membership form (local storage demo)
+    function submitMembership(e){
+      e.preventDefault();
+      const data = {
+        name:document.getElementById('m-name').value,
+        age:document.getElementById('m-age').value,
+        county:document.getElementById('m-county').value,
+        email:document.getElementById('m-email').value,
+        phone:document.getElementById('m-phone').value,
+        interest:document.getElementById('m-interest').value,
+        created:new Date().toISOString()
+      };
+      let list = JSON.parse(localStorage.getItem('urya_members')||'[]');
+      list.unshift(data);
+      localStorage.setItem('urya_members', JSON.stringify(list));
+      alert('Thank you! Membership registration received. We will contact you via email/phone.');
+      e.target.reset();
+    }
+
+    // Contact
+    function submitContact(e){
+      e.preventDefault();
+      alert('Message submitted. Our team will contact you shortly.');
+      e.target.reset();
+    }
+
+    // Newsletter
+    function subscribeNewsletter(e){
+      e.preventDefault();
+      const email = (e.target.querySelector('input[type="email"]') || document.getElementById('news-email')).value;
+      if(!email) return alert('Please provide an email.');
+      alert('Thanks for subscribing — a confirmation was sent to ' + email + ' (demo).');
+      // Integrate with Mailchimp / SendGrid or other provider in production.
+    }
+
+    // Donation modal
+    function openDonate(method){
+      document.getElementById('donation-modal').style.display='flex';
+      document.getElementById('donation-modal').setAttribute('aria-hidden','false');
+      if(method) document.getElementById('donate-method').value = method;
+      renderDonateForm();
+    }
+    function closeDonate(){
+      document.getElementById('donation-modal').style.display='none';
+      document.getElementById('donation-modal').setAttribute('aria-hidden','true');
+    }
+    function renderDonateForm(){
+      const v = document.getElementById('donate-method').value;
+      document.getElementById('donate-mpesa').style.display = v==='mpesa' ? 'block' : 'none';
+      document.getElementById('donate-paypal').style.display = v==='paypal' ? 'block' : 'none';
+      document.getElementById('donate-card').style.display = v==='card' ? 'block' : 'none';
+    }
+    function processMpesa(){
+      const phone = document.getElementById('donate-phone').value;
+      const amt = document.getElementById('donate-amount').value;
+      if(!phone || !amt) return alert('Enter phone and amount.');
+      alert('MPESA STK Push demo initiated for ' + phone + ' (KES ' + amt + ').\n\nNote: integrate Daraja API server-side for real transactions.');
+      closeDonate();
+    }
+
+    // Initialize calendar (simple)
+    function renderCalendar(){
+      const cal = document.getElementById('calendar');
+      cal.innerHTML = '<div style="display:flex; justify-content:space-between; align-items:center"><strong>January 2026</strong></div>';
+      const days = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+      const grid = document.createElement('div'); grid.style.display='grid'; grid.style.gridTemplateColumns='repeat(7,1fr)'; grid.style.gap='6px'; grid.style.marginTop='8px';
+      days.forEach(d=>{
+        const h = document.createElement('div'); h.textContent=d; h.style.fontWeight='700'; h.style.fontSize='12px'; grid.appendChild(h);
+      });
+      for(let i=0;i<31;i++){
+        const cell = document.createElement('div'); cell.style.padding='8px'; cell.style.borderRadius='8px'; cell.style.background='linear-gradient(180deg, #fff, #fbfffb)';
+        cell.textContent = i+1;
+        if(i===23){ cell.style.border='2px solid var(--green)'; cell.style.boxShadow='0 6px 20px rgba(11,107,63,0.06)'; cell.style.cursor='pointer'; cell.addEventListener('click', ()=>openEventRegistration('Regional Youth Forum')); }
+        grid.appendChild(cell);
+      }
+      cal.appendChild(grid);
+    }
+
+    // Basic "CMS" content edit (local only)
+    let editMode=false;
+    function toggleEditMode(){
+      editMode = !editMode;
+      document.querySelectorAll('[id]').forEach(el=>{
+        if(editMode){ el.contentEditable = true; el.style.outline = '1px dashed rgba(11,107,63,0.12)'; }
+        else { el.contentEditable = false; el.style.outline = 'none'; }
+      });
+      alert('Edit mode ' + (editMode ? 'enabled' : 'disabled') + '. Changes are stored only in your browser. Click Export to save JSON of editable content.');
+    }
+    function exportContent(){
+      const keys = Array.from(document.querySelectorAll('[id]')).map(el=>el.id);
+      const data = {};
+      keys.forEach(k=>{
+        const el = document.getElementById(k);
+        data[k] = el.innerHTML;
+      });
+      const blob = new Blob([JSON.stringify(data,null,2)], {type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href=url; a.download='urya-content-export.json'; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Language translations (basic)
+    const translations = {
+      en:{
+        heroTitle:'Youth United for Regional Transformation',
+        heroSub:'UKAMBANI REGIONAL YOUTH ALLIANCE (URYA) — Mobilising and equipping youth in Machakos, Makueni & Kitui with leadership, innovation, and community-driven solutions.',
+        joinCta:'Join Us'
+      },
+      sw:{
+        heroTitle:'Vijana Wamoja kwa Mageuzi ya Kanda',
+        heroSub:'UKAMBANI REGIONAL YOUTH ALLIANCE (URYA) — Kuwashirikisha na kuwawezesha vijana Machakos, Makueni & Kitui kwa uongozi, ubunifu na suluhisho za jamii.',
+        joinCta:'Jiunge'
+      },
+      ki:{
+        heroTitle:'Veve va Kuveta kwa Kanda ya Ukambani',
+        heroSub:'UKAMBANI REGIONAL YOUTH ALLIANCE (URYA) — Kuithia na kuvang\'a veve va Ukambani (Machakos, Makueni & Kitui) na utembelezi wa uvuya na uthu.',
+        joinCta:'Vanga'
+      }
+    };
+    document.getElementById('lang').addEventListener('change', e=>{
+      const v = e.target.value;
+      document.getElementById('hero-title').textContent = translations[v].heroTitle;
+      document.getElementById('hero-sub').textContent = translations[v].heroSub;
+      document.querySelectorAll('.cta').forEach(btn=>{
+        if(btn.textContent.trim().toLowerCase().includes('join') || btn.textContent.trim().toLowerCase().includes('jiunge') || btn.textContent.trim().toLowerCase().includes('vanga')){
+          btn.textContent = translations[v].joinCta;
+        }
+      });
+    });
+
+    // SEO-friendly favicons (simple)
+    (function addFavicons(){
+      const link = document.createElement('link'); link.rel='icon'; link.href='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230b6b3f%22/><text x=%2250%22 y=%2258%22 font-size=%2250%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Poppins%22>U</text></svg>';
+      document.head.appendChild(link);
+    })();
+
+    // Initialize app
+    function init(){
+      animateCounters();
+      renderEvents();
+      renderPosts();
+      renderGallery();
+      renderCalendar();
+      // small delay: counters appear after content load
+      setTimeout(animateCounters, 600);
+    }
+    window.addEventListener('load', init);
+
+    // Accessibility: close lightbox on Esc
+    window.addEventListener('keydown', e=>{
+      if(e.key==='Escape'){ closeLightbox(); closeDonate(); }
+    });
+
+    // Simple performance-friendly image lazy loading
+    if('loading' in HTMLImageElement.prototype){
+      document.querySelectorAll('img').forEach(img=>img.loading='lazy');
+    }
+
+    // Analytics placeholder (replace with real ID)
+/*
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    ga('create','UA-XXXXX-Y','auto'); ga('send','pageview');
+*/
+
+  </script>
+</body>
+</html>
